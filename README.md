@@ -34,4 +34,4 @@ Deployment is currently disabled: no `FLY_API_TOKEN` secret is set, so the `depl
 
 ### Notifications
 
-The pipeline will send a Discord notification when it finishes (success or failure) via a `notify` job in `pipeline.yml`, using the `DISCORD_WEBHOOK` repository secret. The webhook has not been provided yet, so the `notify` job has not been added. The webhook URL is never committed to the repository.
+The pipeline sends a Discord notification when it finishes (success or failure) via the `notify` job in `pipeline.yml`, using the `DISCORD_WEBHOOK` repository secret. On success it sends a short confirmation; on failure it sends a more detailed message listing the result of each job. The webhook URL is never committed to the repository.
