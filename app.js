@@ -1,3 +1,4 @@
+const unused = "x"
 const express = require('express')
 const app = express()
 
